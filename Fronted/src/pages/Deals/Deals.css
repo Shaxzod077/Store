@@ -1,0 +1,176 @@
+:root{
+  --accent: #6e00ff; 
+  --muted: #666;
+  --bg: #fff;
+  --card-shadow: 0 6px 18px rgba(16,16,26,0.06);
+}
+
+.products-section {
+  padding: 20px;
+  font-family: Inter, "Helvetica Neue", Arial, sans-serif;
+  background: #f8f8fb;
+}
+
+.section-title {
+  margin: 0 0 18px 0;
+  font-size: 20px;
+  color: #222;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.product-card {
+  background: var(--bg);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--card-shadow);
+  display: flex;
+  flex-direction: column;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.product-card:hover{
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(16,16,26,0.09);
+}
+
+.card-media{
+  position: relative;
+  padding: 12px;
+  background: linear-gradient(180deg, rgba(0,0,0,0.02), rgba(0,0,0,0.00));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 160px;
+}
+.card-media img{
+  width: 100%;
+  max-height: 190px;
+  object-fit: contain;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.wish-btn{
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.95);
+  border: 1px solid rgba(16,16,26,0.06);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.top-badge{
+  position: absolute;
+  left: 10px;
+  top: 10px;
+  background: #fff;
+  color: #1a9b5a;
+  padding: 4px 8px;
+  font-size: 11px;
+  border-radius: 999px;
+  font-weight: 600;
+  box-shadow: 0 4px 10px rgba(10,10,20,0.04);
+}
+
+.card-body{
+  padding: 12px 14px 16px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.card-title{
+  margin: 0;
+  font-size: 14px;
+  color: #222;
+  min-height: 36px;
+}
+
+.price-row{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.price-block .price{
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 16px;
+}
+.old-price{
+  text-decoration: line-through;
+  color: #a0a0a8;
+  font-size: 12px;
+  margin-top: 2px;
+}
+
+.installment{
+  background: #fff3b0;
+  color: #333;
+  font-size: 12px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.card-desc{
+  margin: 0;
+  font-size: 13px;
+  color: var(--muted);
+  min-height: 36px;
+}
+
+.meta-row{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.rating{
+  font-size: 13px;
+  color: #ffb400;
+  font-weight: 700;
+}
+.reviews{
+  color: var(--muted);
+  font-weight: 500;
+  margin-left: 6px;
+  font-size: 12px;
+  color: #6b6b73;
+}
+
+.add-btn{
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  font-size: 14px;
+}
+.add-btn:hover{
+  filter: brightness(1.05);
+}
+
+@media (max-width: 600px){
+  .product-grid{
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

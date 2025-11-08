@@ -1,0 +1,130 @@
+.grid-wrap {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 18px;
+  padding: 18px 36px;
+  background: #fff;
+}
+
+.pcard {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(16,16,24,0.06);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #f0f0f3;
+}
+
+.pcard-top {
+  position: relative;
+  padding: 12px;
+  background: linear-gradient(180deg,#fff,#fff);
+}
+.pcard-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+  background: #f6f6f8;
+}
+
+.pcard-wish {
+  position: absolute;
+  top: 10px;
+  right: 14px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid rgba(0,0,0,0.08);
+  background: rgba(255,255,255,0.9);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:16px;
+  cursor:pointer;
+}
+
+.pcard-badges {
+  position: absolute;
+  left: 14px;
+  bottom: 12px;
+  display:flex;
+  gap:8px;
+}
+.badge {
+  font-size:11px;
+  padding:5px 8px;
+  border-radius:12px;
+  color:#fff;
+  font-weight:600;
+}
+.badge.green { background:#2dbb6e; }
+.badge.pink { background:#ff5c9e; }
+
+.pcard-body {
+  padding: 12px;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  flex:1;
+}
+
+.pcard-price-row {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:10px;
+}
+.price .current {
+  color:#5b16ff;
+  font-weight:700;
+  font-size:16px;
+}
+.price .old {
+  color:#9b9b9b;
+  font-size:13px;
+  text-decoration:line-through;
+  margin-top:2px;
+}
+.inst {
+  background:#fff20010;
+  color:#b88600;
+  padding:6px 8px;
+  border-radius:6px;
+  font-weight:700;
+  font-size:12px;
+}
+
+.pcard-title {
+  font-size:14px;
+  color:#333;
+  min-height:36px;
+}
+.pcard-meta {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  font-size:13px;
+  color:#777;
+}
+
+.pcard-action {
+  margin-top:auto;
+  background: linear-gradient(90deg,#6e2bff,#b44dff);
+  color:#fff;
+  border:none;
+  padding:12px;
+  border-radius:10px;
+  font-weight:700;
+  cursor:pointer;
+  width:100%;
+  box-shadow: 0 6px 18px rgba(110,43,255,0.18);
+}
+.pcard-action:hover { opacity:0.95; }
+
+@media (max-width:720px) {
+  .pcard-image { height:160px; }
+  .pcard-action { padding:10px; }
+}

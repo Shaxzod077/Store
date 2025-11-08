@@ -1,0 +1,14 @@
+.paragreph span {
+    color: black;
+    font-size: 19px;
+}
+
+.paragreph h1 {
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+
+.paragreph p {
+    color: #3a3a3a;
+}
